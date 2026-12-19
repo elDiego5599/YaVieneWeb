@@ -1,6 +1,6 @@
 # Ya Viene — landing
 
-> **Note:** This project targets Barranquilla, Colombia, so its docs and earlier commit history are in Spanish. New commits are in English.
+> **Note:** This is a personal project developed independently and presented to the Área Metropolitana de Barranquilla (AMB), not an agency or client work. This project targets Barranquilla, Colombia, so its docs and earlier commit history are in Spanish. New commits are in English.
 
 La página de [Ya Viene](https://github.com/elDiego5599/YaViene): el bus en
 vivo en Barranquilla. Vite, TypeScript y CSS a mano. Sin framework de
